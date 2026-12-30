@@ -12,3 +12,5 @@ de consulter et d'annuler les réservations. Les données sont conservées en m�
 
 Le projet de départ est volontairement minimal. Git, CI/CD et les conteneurs
 seront configurés progressivement durant les TP.
+## DevOps
+Projet pratique de gestion des reservations de salles.
