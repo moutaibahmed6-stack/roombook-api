@@ -1,1 +1,2 @@
+Documentation utilisateur RoomBook
 Documentation technique RoomBook
